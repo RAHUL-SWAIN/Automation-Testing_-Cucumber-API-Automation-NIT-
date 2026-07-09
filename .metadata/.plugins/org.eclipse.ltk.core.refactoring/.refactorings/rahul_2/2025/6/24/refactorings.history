@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;rahul_2/src/test/resources/Feature/login.feature&apos; to &apos;login_flip.feature&apos;" description="Rename resource &apos;login.feature&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/test/resources/Feature/login.feature" name="login_flip.feature" stamp="1749635712021" updateReferences="true"/>
+</session>
